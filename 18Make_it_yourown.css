@@ -1,0 +1,34 @@
+/*  */
+body {
+    margin: 20px;
+    font-family: Times, serif, Geneva, Tahoma, sans-serif;
+}
+
+.selfphoto {
+    width: 150px;
+    border-radius: 100%;
+    /* background-color: #d8cefe; */
+    /* padding: 20px; */
+}
+
+.word {
+    padding: 20px;
+    text-align: center;
+    color: #2b2839;
+}
+
+.card {
+    display: flex;
+    /* justify-content:end; */
+    padding: 20px;
+    width: 400px;
+    margin: 40px auto;
+    background-color: #ddebf8;
+    border: 6px solid #d8cefe;
+    border-radius: 20px;
+
+}
+
+.border_dotted {
+    border: 1px dotted blue;
+}
